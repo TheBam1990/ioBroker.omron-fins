@@ -30,7 +30,7 @@ Export the symbol table from CX-Programmer as CSV or tab-separated text and past
 
 ## Changelog
 
-### Unreleased
+### **WORK IN PROGRESS**
 
 - Updated vulnerable dependencies and the lockfile to resolve the 23 open Dependabot alerts from 2026-11-03.
 - Updated additional development dependencies and corrected test commands and Mocha type declarations.
